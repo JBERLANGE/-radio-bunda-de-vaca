@@ -16,12 +16,12 @@
     "capa": "BD__023.jpg"
   },
   {
-    "tituloID": "BD__135",
-    "titulo": "Barra de Saia na Cabeça",
+    "tituloID": "BD__136",
+    "titulo": "Lindo Requebrado da Caboca",
     "autor": "Zeca Berlange",
     "estilo": "Carimbó",
     "descricao": "José Berlange Andrade",
-    "capa": "BD__135.jpg"
+    "capa": "BD__136.jpg"
   },
   {
     "tituloID": "BD__061",
@@ -86,6 +86,14 @@
     "estilo": "Samba-Xote",
     "descricao": "Ernesto Melo",
     "capa": "BD__101.jpg"
+  },
+  {
+    "tituloID": "BD__135",
+    "titulo": "Barra de Saia na Cabeça",
+    "autor": "Zeca Berlange",
+    "estilo": "Carimbó",
+    "descricao": "José Berlange Andrade",
+    "capa": "BD__135.jpg"
   },
   {
     "tituloID": "BD__107",
