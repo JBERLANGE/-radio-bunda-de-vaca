@@ -331,8 +331,6 @@
 
 <script data-goatcounter="https://jberlange.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 
-
-
 <body>
 
   <div class="painel-radio">
@@ -722,6 +720,12 @@
             document.getElementById("capaDireita").src =
               "capas/" + item.capa;
           }
+          
+          if (item.tituloID.startsWith("BA__") && item.capa) {
+            document.getElementById("capaEsquerda").src =
+              "capas/BA__000.jpg";
+          }
+          
           document.getElementById("nomeAutor").textContent = "© " + item.descricao;
           document.getElementById("musicaAtual").textContent = item.titulo;
           document.getElementById("descricaoAtual").textContent =
