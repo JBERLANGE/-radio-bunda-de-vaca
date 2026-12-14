@@ -512,6 +512,14 @@
     "capa": "BD__111.jpg"
   },
   {
+    "tituloID": "BD__139",
+    "titulo": "Grito de Solidão",
+    "autor": "Heitor Almeida",
+    "estilo": "MPB",
+    "descricao": "Heitor Facundo Almeida",
+    "capa": "BD__024.jpg"
+  },
+  {
     "tituloID": "BD__124",
     "titulo": "Herois Chifrins",
     "autor": "D'Amaral Basinho",
@@ -1022,6 +1030,14 @@
     "estilo": "Rock beradeiro",
     "descricao": "Jose Berlange Andrade",
     "capa": "BD__075.jpg"
+  },
+  {
+    "tituloID": "BD__140",
+    "titulo": "Zilma Meu Porto Seguro",
+    "autor": "Heitor Almeida",
+    "estilo": "MPB",
+    "descricao": "Heitor Facundo Almeida",
+    "capa": "BD__024.jpg"
   },
   {
     "tituloID": "BD__076",
