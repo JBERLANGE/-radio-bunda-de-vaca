@@ -15,6 +15,22 @@
     "descricao": "José Berlange Andrade",
     "capa": "BD__023.jpg"
   },
+ {
+    "tituloID": "BD__145",
+    "titulo": "Feliz Ano Novo",
+    "autor": "Amancio de Lima",
+    "estilo": "Forró",
+    "descricao": "Amancio Bento de Lima",
+    "capa": "BD__114.jpg"
+  },
+  {
+    "tituloID": "BD__144",
+    "titulo": "Na Curva do Rio",
+    "autor": "D'Amaral Basinho & Zeca Berlange",
+    "estilo": "MPB Amazônida",
+    "descricao": "Antônio Serpa do Amaral Filho & José Berlange Andrade",
+    "capa": "BD__144.jpg"
+  },
   {
     "tituloID": "BD__141",
     "titulo": "I-JUCA PIRAMA Y Raoni",
